@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoreo Regulatorio</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">RegulaWatch</div>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sectores">Sectores</a></li>
+                <li><a href="#alertas">Alertas</a></li>
+                <li><a href="#chatbot">Chat</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero" id="inicio">
+            <div class="hero-text">
+                <h1>Monitoreo de Cumplimiento Regulatorio</h1>
+                <p>
+                    Mantente actualizado con cambios regulatorios en tiempo real para evitar sanciones y riesgos legales.
+                </p>
+
+                <button>Explorar Plataforma</button>
+            </div>
+        </div>
+    </header>
+
+
+    <section class="cards-section" id="sectores">
+
+        <div class="card">
+            <h2>Banca</h2>
+            <p>
+                Supervisión de normativas financieras, prevención de lavado de dinero y cumplimiento internacional.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Farmacéutica</h2>
+            <p>
+                Seguimiento de regulaciones sanitarias, trazabilidad y control de medicamentos.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Energía</h2>
+            <p>
+                Monitoreo ambiental, seguridad industrial y regulaciones energéticas.
+            </p>
+        </div>
+
+    </section>
+
+
+    <section class="stats">
+
+        <div class="stat-box">
+            <h2>+500</h2>
+            <p>Normativas monitoreadas</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>24/7</h2>
+            <p>Actualización en tiempo real</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>98%</h2>
+            <p>Reducción de riesgos</p>
+        </div>
+
+    </section>
+
+
+    <section class="alerts" id="alertas">
+
+        <h2>Alertas Regulatorias</h2>
+
+        <div class="alert-card red">
+            Nueva regulación bancaria sobre protección de datos financieros.
+        </div>
+
+        <div class="alert-card yellow">
+            Actualización en normativas de farmacovigilancia.
+        </div>
+
+        <div class="alert-card green">
+            Certificación energética aprobada correctamente.
+        </div>
+
+    </section>
+
+
+    <section class="chat-section" id="chatbot">
+
+        <h2>Asistente Inteligente IA</h2>
+
+        <div class="chat-container">
+
+            <div class="chat-box" id="chat-box">
+                <div class="message bot">
+                    Hola, soy tu asistente regulatorio inteligente. ¿En qué puedo ayudarte?
+                </div>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Pregunta algo...">
+                <button onclick="sendMessage()">Enviar</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
